@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T18:07:00.845397+00:00",
+ "updated": "2026-11-28T18:25:25.052710+00:00",
  "picks": [
   {
    "id": 4,
@@ -3734,8 +3734,8 @@
    "odds": 6.0,
    "bookie": "Sky Bet",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": "Super Sub",
    "pids": [
     505059
@@ -4075,8 +4075,8 @@
    "odds": 8.5,
    "bookie": "William Hill",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": null,
    "pids": [
     660326
@@ -4108,8 +4108,8 @@
    "odds": 30.0,
    "bookie": "Sky Bet",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -0.5,
    "note": "Double (Super Sub)",
    "pids": [
     505059,
