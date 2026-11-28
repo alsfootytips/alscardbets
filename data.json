@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T16:39:53.355450+00:00",
+ "updated": "2026-11-28T17:07:04.353906+00:00",
  "picks": [
   {
    "id": 4,
@@ -3716,8 +3716,8 @@
    "odds": 11.2,
    "bookie": "BetMGM",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -0.5,
    "note": "Double (Golden Sub on Janelt)",
    "pids": [
     688273,
@@ -3761,8 +3761,8 @@
    "odds": 32.5,
    "bookie": "BetMGM",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -0.5,
    "note": "Double (Golden Sub on Tanaka)",
    "pids": [
     935728,
