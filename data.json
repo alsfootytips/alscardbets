@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:07:04.353906+00:00",
+ "updated": "2026-11-28T17:26:53.547418+00:00",
  "picks": [
   {
    "id": 4,
@@ -4042,8 +4042,8 @@
    "odds": 5.0,
    "bookie": "Sky Bet",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": "Super Sub",
    "pids": [
     80295
