@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T00:02:41.844519+00:00",
+ "updated": "2026-12-01T00:10:32.558562+00:00",
  "picks": [
   {
    "id": 4,
@@ -4406,6 +4406,67 @@
     ]
    ],
    "ko": "2026-11-28T15:00:00+00:00"
+  },
+  {
+   "id": 215,
+   "date": "2026-11-30",
+   "player": "Mario Pa\u0161ali\u0107",
+   "game": "Lecce v Atalanta",
+   "kind": "single",
+   "odds": 9.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": null,
+   "pids": [],
+   "lg": "Serie A",
+   "close": 9.5,
+   "hist": [
+    [
+     "2026-11-30T08:40:41+00:00",
+     9.5,
+     "bet365",
+     6.14
+    ],
+    [
+     "2026-11-30T16:40:07+00:00",
+     9.5,
+     "bet365",
+     6.59
+    ]
+   ],
+   "ko": "2026-11-30T17:30:00+00:00"
+  },
+  {
+   "id": 216,
+   "date": "2026-11-30",
+   "player": "Alexander Lind",
+   "game": "OB v Nordsj\u00e6lland",
+   "kind": "single",
+   "odds": 5.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": null,
+   "pids": [],
+   "lg": "Superligaen"
+  },
+  {
+   "id": 217,
+   "date": "2026-11-30",
+   "player": "Alexander Lind + Julius Askou",
+   "game": "OB v Nordsj\u00e6lland",
+   "kind": "builder",
+   "odds": null,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "builder price not recorded",
+   "pids": [],
+   "lg": "Superligaen"
   }
  ]
 }
