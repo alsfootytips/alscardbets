@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T18:41:40.380046+00:00",
+ "updated": "2026-12-02T18:51:38.858319+00:00",
  "picks": [
   {
    "id": 4,
@@ -4633,6 +4633,21 @@
     1174672
    ],
    "lg": "Premier League (ENG)"
+  },
+  {
+   "id": 228,
+   "date": "2026-12-02",
+   "player": "James McAtee",
+   "game": "Hull v Nottm Forest",
+   "kind": "single",
+   "odds": 5.5,
+   "bookie": "William Hill",
+   "stake": 1,
+   "result": null,
+   "pl": null,
+   "note": "Impact Sub",
+   "pids": [],
+   "lg": "Premier League"
   }
  ]
 }
