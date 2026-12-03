@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T15:40:03.547015+00:00",
+ "updated": "2026-12-03T15:50:04.146689+00:00",
  "picks": [
   {
    "id": 4,
@@ -4494,8 +4494,8 @@
    "odds": 4.0,
    "bookie": "bet365",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "W",
+   "pl": 3.0,
    "note": "Sub On Play On",
    "pids": [
     1174672
@@ -4558,8 +4558,8 @@
    "odds": 11.0,
    "bookie": "Sky Bet",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": "Super Sub",
    "pids": [
     1684578
@@ -4575,8 +4575,8 @@
    "odds": 6.75,
    "bookie": "BetMGM",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -0.5,
    "note": "Golden Sub",
    "pids": [
     1656860
@@ -4596,7 +4596,8 @@
    "pl": null,
    "note": "Sub On Play On",
    "pids": [
-    1174672
+    1174672,
+    541582
    ],
    "lg": "Premier League"
   },
@@ -4613,7 +4614,8 @@
    "pl": null,
    "note": "Sub On Play On",
    "pids": [
-    541582
+    541582,
+    1684578
    ],
    "lg": "AFC Champions League Two - E (INT)"
   },
@@ -4630,7 +4632,8 @@
    "pl": null,
    "note": "Sub On Play On; treble",
    "pids": [
-    1174672
+    1174672,
+    541582
    ],
    "lg": "Premier League (ENG)"
   },
