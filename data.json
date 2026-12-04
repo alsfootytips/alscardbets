@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:30:03.092632+00:00",
+ "updated": "2026-12-04T23:40:04.800071+00:00",
  "picks": [
   {
    "id": 4,
@@ -4790,6 +4790,51 @@
     ]
    ],
    "ko": "2026-12-04T19:45:00+00:00"
+  },
+  {
+   "id": 236,
+   "date": "2026-12-03",
+   "player": "Anton Lagerlund",
+   "game": "Varberg v \u00d6rgryte",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "Midnite",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "no sub cover",
+   "pids": [],
+   "lg": "Allsvenskan play-off"
+  },
+  {
+   "id": 237,
+   "date": "2026-12-03",
+   "player": "Anton Lagerlund + Alfonsi",
+   "game": "Varberg v \u00d6rgryte",
+   "kind": "builder",
+   "odds": 13.0,
+   "bookie": "Midnite",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Bet Builder; no sub cover",
+   "pids": [],
+   "lg": "Allsvenskan play-off"
+  },
+  {
+   "id": 238,
+   "date": "2026-12-03",
+   "player": "Laturnus + Alfonsi + Anton Lagerlund",
+   "game": "Varberg v \u00d6rgryte",
+   "kind": "builder",
+   "odds": 41.0,
+   "bookie": "bet365",
+   "stake": 0.25,
+   "result": "L",
+   "pl": -0.25,
+   "note": "treble builder; Sub On Play On",
+   "pids": [],
+   "lg": "Allsvenskan play-off"
   }
  ]
 }
