@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:20:02.860936+00:00",
+ "updated": "2026-12-04T23:30:03.092632+00:00",
  "picks": [
   {
    "id": 4,
@@ -4477,8 +4477,8 @@
    "odds": 3.75,
    "bookie": "bet365",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "V",
+   "pl": 0,
    "note": "Sub On Play On",
    "pids": [
     541582
@@ -4511,8 +4511,8 @@
    "odds": 4.75,
    "bookie": "bet365",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": "Sub On Play On",
    "pids": [],
    "lg": "2. Bundesliga"
@@ -4526,8 +4526,8 @@
    "odds": 9.5,
    "bookie": "bet365",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "V",
+   "pl": 0,
    "note": "Sub On Play On",
    "pids": [
     541582
@@ -4571,19 +4571,35 @@
   {
    "id": 224,
    "date": "2026-12-02",
-   "player": "Franco da Rocha + Alysson Edward",
+   "player": "Alysson Edward",
    "game": "Aston Villa v Everton",
-   "kind": "builder",
+   "kind": "single",
    "odds": 6.75,
    "bookie": "BetMGM",
-   "stake": 0.5,
+   "stake": 1,
    "result": "L",
-   "pl": -0.5,
+   "pl": -1,
    "note": "Golden Sub",
    "pids": [
     1656860
    ],
-   "lg": "Premier League"
+   "lg": "Premier League",
+   "close": 7.5,
+   "hist": [
+    [
+     "2026-11-30T14:00:31+00:00",
+     7.0,
+     "bet365",
+     5.21
+    ],
+    [
+     "2026-11-30T20:20:31+00:00",
+     7.5,
+     "bet365",
+     5.21
+    ]
+   ],
+   "ko": "2026-12-02T20:15:00+00:00"
   },
   {
    "id": 225,
@@ -4594,8 +4610,8 @@
    "odds": 15.0,
    "bookie": "bet365",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "V",
+   "pl": 0,
    "note": "Sub On Play On",
    "pids": [
     1174672,
@@ -4612,8 +4628,8 @@
    "odds": 85.5,
    "bookie": "bet365",
    "stake": 0.5,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -0.5,
    "note": "Sub On Play On",
    "pids": [
     541582,
@@ -4630,8 +4646,8 @@
    "odds": 71.25,
    "bookie": "bet365",
    "stake": 0.25,
-   "result": null,
-   "pl": null,
+   "result": "V",
+   "pl": 0,
    "note": "Sub On Play On; treble",
    "pids": [
     1174672,
@@ -4648,11 +4664,132 @@
    "odds": 5.5,
    "bookie": "William Hill",
    "stake": 1,
-   "result": null,
-   "pl": null,
+   "result": "L",
+   "pl": -1,
    "note": "Impact Sub",
    "pids": [],
    "lg": "Premier League"
+  },
+  {
+   "id": 229,
+   "date": "2026-12-02",
+   "player": "Jo\u00e3o Gomes + Sean Klaiber",
+   "game": "Aston Villa v Everton / Bochum v Augsburg",
+   "kind": "double",
+   "odds": 20.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "Premier League / 2. Bundesliga"
+  },
+  {
+   "id": 230,
+   "date": "2026-12-02",
+   "player": "Jo\u00e3o Gomes + Sean Klaiber + Y\u00e9remi Pino",
+   "game": "Aston Villa v Everton / Bochum v Augsburg / Chelsea v Crystal Palace",
+   "kind": "double",
+   "odds": null,
+   "bookie": "bet365",
+   "stake": 0.25,
+   "result": "L",
+   "pl": -0.25,
+   "note": "treble; price not recorded",
+   "pids": [],
+   "lg": "Premier League / 2. Bundesliga"
+  },
+  {
+   "id": 231,
+   "date": "2026-12-03",
+   "player": "Fabr\u00edcio Bruno",
+   "game": "Cruzeiro v Internacional",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "S\u00e9rie A (BRA)"
+  },
+  {
+   "id": 232,
+   "date": "2026-12-03",
+   "player": "Reid Roberts",
+   "game": "San Jose v Houston",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "MLS"
+  },
+  {
+   "id": 233,
+   "date": "2026-12-03",
+   "player": "Reid Roberts + Fabr\u00edcio Bruno",
+   "game": "San Jose v Houston / Cruzeiro v Internacional",
+   "kind": "double",
+   "odds": 18.77,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "MLS / S\u00e9rie A (BRA)"
+  },
+  {
+   "id": 234,
+   "date": "2026-12-03",
+   "player": "Andr\u00e9 Ramalho",
+   "game": "Remo v Corinthians",
+   "kind": "single",
+   "odds": 4.0,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub",
+   "pids": [],
+   "lg": "S\u00e9rie A (BRA)"
+  },
+  {
+   "id": 235,
+   "date": "2026-12-04",
+   "player": "Niko Sigur",
+   "game": "Toulouse v PSG",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 3.33,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "Ligue 1",
+   "close": 4.5,
+   "hist": [
+    [
+     "2026-12-04T17:45:42+00:00",
+     4.5,
+     "bet365",
+     3.81
+    ],
+    [
+     "2026-12-04T19:33:25+00:00",
+     4.5,
+     "bet365",
+     3.77
+    ]
+   ],
+   "ko": "2026-12-04T19:45:00+00:00"
   }
  ]
 }
