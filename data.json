@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:30:03.069914+00:00",
+ "updated": "2026-12-06T03:40:03.660412+00:00",
  "picks": [
   {
    "id": 4,
@@ -4835,6 +4835,390 @@
    "note": "treble builder; Sub On Play On",
    "pids": [],
    "lg": "Allsvenskan play-off"
+  },
+  {
+   "id": 239,
+   "date": "2026-12-05",
+   "player": "Derek Mazou-Sacko",
+   "game": "Watford v Millwall",
+   "kind": "single",
+   "odds": 3.5,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "V",
+   "pl": 0,
+   "note": "Super Sub; benched, cashed out (return not recorded)",
+   "pids": [],
+   "lg": "Championship",
+   "close": 3.6,
+   "hist": [
+    [
+     "2026-12-03T20:20:53+00:00",
+     3.6,
+     "BetMGM",
+     3.09
+    ]
+   ],
+   "ko": "2026-12-05T12:30:00+00:00"
+  },
+  {
+   "id": 240,
+   "date": "2026-12-05",
+   "player": "Luca Stephenson",
+   "game": "Bolton v Blackburn",
+   "kind": "single",
+   "odds": 4.0,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub",
+   "pids": [],
+   "lg": "Championship",
+   "close": 4.2,
+   "hist": [
+    [
+     "2026-12-03T17:10:47+00:00",
+     4.2,
+     "BetMGM",
+     3.5
+    ],
+    [
+     "2026-12-05T11:54:54+00:00",
+     4.2,
+     "BetMGM",
+     3.6
+    ]
+   ],
+   "ko": "2026-12-05T12:30:00+00:00"
+  },
+  {
+   "id": 241,
+   "date": "2026-12-05",
+   "player": "Derek Mazou-Sacko + Luca Stephenson",
+   "game": "Watford v Millwall / Bolton v Blackburn",
+   "kind": "double",
+   "odds": 14.0,
+   "bookie": "Sky Bet",
+   "stake": 0.5,
+   "result": "V",
+   "pl": 0,
+   "note": "Super Sub; cashed out (return not recorded)",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 242,
+   "date": "2026-12-05",
+   "player": "Jordan Zemura",
+   "game": "Watford v Millwall",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub",
+   "pids": [],
+   "lg": "Championship",
+   "close": 5.0,
+   "hist": [
+    [
+     "2026-12-03T20:20:53+00:00",
+     5.0,
+     "Sky Bet",
+     3.78
+    ],
+    [
+     "2026-12-05T11:57:05+00:00",
+     5.0,
+     "Sky Bet",
+     3.68
+    ]
+   ],
+   "ko": "2026-12-05T12:30:00+00:00"
+  },
+  {
+   "id": 243,
+   "date": "2026-12-05",
+   "player": "Jordan Zemura + Luca Stephenson",
+   "game": "Watford v Millwall / Bolton v Blackburn",
+   "kind": "double",
+   "odds": 20.0,
+   "bookie": "Sky Bet",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Super Sub",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 244,
+   "date": "2026-12-05",
+   "player": "Harvey Knibbs",
+   "game": "Charlton v Birmingham",
+   "kind": "single",
+   "odds": 7.0,
+   "bookie": "William Hill",
+   "stake": 1,
+   "result": "V",
+   "pl": 0,
+   "note": "Impact Sub; not in XI",
+   "pids": [],
+   "lg": "Championship",
+   "close": 7.0,
+   "hist": [
+    [
+     "2026-12-03T18:25:50+00:00",
+     6.5,
+     "bet365",
+     3.54
+    ],
+    [
+     "2026-12-03T21:32:45+00:00",
+     7.0,
+     "BetMGM",
+     3.54
+    ]
+   ],
+   "ko": "2026-12-05T15:00:00+00:00"
+  },
+  {
+   "id": 245,
+   "date": "2026-12-05",
+   "player": "Matty Cash",
+   "game": "Aston Villa v Crystal Palace",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "William Hill",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Impact Sub",
+   "pids": [],
+   "lg": "Premier League",
+   "close": 5.0,
+   "hist": [
+    [
+     "2026-12-03T22:09:40+00:00",
+     4.9,
+     "BetMGM",
+     3.76
+    ],
+    [
+     "2026-12-04T11:51:02+00:00",
+     5.0,
+     "William Hill",
+     3.76
+    ]
+   ],
+   "ko": "2026-12-05T15:00:00+00:00"
+  },
+  {
+   "id": 246,
+   "date": "2026-12-05",
+   "player": "Matty Cash + Harvey Knibbs",
+   "game": "Aston Villa v Crystal Palace / Charlton v Birmingham",
+   "kind": "double",
+   "odds": 35.0,
+   "bookie": "William Hill",
+   "stake": 0.5,
+   "result": "V",
+   "pl": 0,
+   "note": "Impact Sub; Knibbs benched, cashed out (return not recorded)",
+   "pids": [],
+   "lg": "Premier League / Championship"
+  },
+  {
+   "id": 247,
+   "date": "2026-12-05",
+   "player": "Josko Gvardiol",
+   "game": "Brentford v Manchester City",
+   "kind": "single",
+   "odds": 6.0,
+   "bookie": "William Hill",
+   "stake": 1,
+   "result": "V",
+   "pl": 0,
+   "note": "Impact Sub; did not start (came on 66' per StatsHub), settled void per Alex",
+   "pids": [],
+   "lg": "Premier League",
+   "close": 6.0,
+   "hist": [
+    [
+     "2026-12-03T20:57:31+00:00",
+     6.5,
+     "BetMGM",
+     3.96
+    ],
+    [
+     "2026-12-05T00:44:02+00:00",
+     6.0,
+     "William Hill",
+     3.96
+    ]
+   ],
+   "ko": "2026-12-05T20:00:00+00:00"
+  },
+  {
+   "id": 248,
+   "date": "2026-12-05",
+   "player": "Josko Gvardiol + Matty Cash + Harvey Knibbs",
+   "game": "Brentford v Man City / Villa v Palace / Charlton v Birmingham",
+   "kind": "double",
+   "odds": 210.0,
+   "bookie": "William Hill",
+   "stake": 0.25,
+   "result": "L",
+   "pl": -0.25,
+   "note": "treble; Knibbs & Gvardiol void, ran as Cash single, lost",
+   "pids": [],
+   "lg": "Premier League / Championship"
+  },
+  {
+   "id": 249,
+   "date": "2026-12-05",
+   "player": "Ao Tanaka",
+   "game": "Leeds United v Ipswich Town",
+   "kind": "single",
+   "odds": 6.25,
+   "bookie": "BetMGM",
+   "stake": 1,
+   "result": "W",
+   "pl": 5.25,
+   "note": "Golden Sub",
+   "pids": [],
+   "lg": "Premier League",
+   "close": 6.25,
+   "hist": [
+    [
+     "2026-12-04T00:25:37+00:00",
+     6.25,
+     "BetMGM",
+     4.37
+    ],
+    [
+     "2026-12-04T14:41:23+00:00",
+     6.25,
+     "BetMGM",
+     4.88
+    ],
+    [
+     "2026-12-04T20:14:32+00:00",
+     6.25,
+     "BetMGM",
+     5.02
+    ]
+   ],
+   "ko": "2026-12-05T15:00:00+00:00"
+  },
+  {
+   "id": 250,
+   "date": "2026-12-05",
+   "player": "Saud Abdulhamid",
+   "game": "Lens v Le Havre",
+   "kind": "single",
+   "odds": 5.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 4.5,
+   "note": "Sub On Play On; booked 53'",
+   "pids": [],
+   "lg": "Ligue 1"
+  },
+  {
+   "id": 251,
+   "date": "2026-12-05",
+   "player": "Noah Cadiou",
+   "game": "Strasbourg v Lorient",
+   "kind": "single",
+   "odds": 6.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "Ligue 1",
+   "close": 5.5,
+   "hist": [
+    [
+     "2026-12-04T16:05:03+00:00",
+     6.0,
+     "bet365",
+     4.96
+    ],
+    [
+     "2026-12-05T17:50:56+00:00",
+     5.5,
+     "bet365",
+     4.96
+    ]
+   ],
+   "ko": "2026-12-05T19:45:00+00:00"
+  },
+  {
+   "id": 252,
+   "date": "2026-12-05",
+   "player": "Pape Diop",
+   "game": "Strasbourg v Lorient",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Sub On Play On; started, not booked",
+   "pids": [],
+   "lg": "Ligue 1"
+  },
+  {
+   "id": 253,
+   "date": "2026-12-05",
+   "player": "Noah Cadiou + Pape Diop",
+   "game": "Strasbourg v Lorient",
+   "kind": "builder",
+   "odds": 26.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Bet Builder; Cadiou not booked",
+   "pids": [],
+   "lg": "Ligue 1"
+  },
+  {
+   "id": 254,
+   "date": "2026-12-05",
+   "player": "Ahmetcan Kaplan",
+   "game": "Sparta Rotterdam v NEC",
+   "kind": "single",
+   "odds": 4.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 3.5,
+   "note": "Sub On Play On",
+   "pids": [],
+   "lg": "Eredivisie",
+   "close": 4.5,
+   "hist": [
+    [
+     "2026-12-04T12:28:47+00:00",
+     4.5,
+     "bet365",
+     3.86
+    ],
+    [
+     "2026-12-05T17:30:44+00:00",
+     4.5,
+     "bet365",
+     3.35
+    ]
+   ],
+   "ko": "2026-12-05T17:45:00+00:00"
   }
  ]
 }
