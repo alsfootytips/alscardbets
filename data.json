@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T22:40:02.468208+00:00",
+ "updated": "2026-12-06T22:50:03.700552+00:00",
  "picks": [
   {
    "id": 4,
@@ -5219,6 +5219,249 @@
     ]
    ],
    "ko": "2026-12-05T17:45:00+00:00"
+  },
+  {
+   "id": 255,
+   "date": "2026-12-06",
+   "player": "Gvidas Gineitis",
+   "game": "Genoa v Torino",
+   "kind": "single",
+   "odds": 4.75,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 3.75,
+   "note": "booked 34'",
+   "pids": [],
+   "lg": "Serie A",
+   "close": 4.5,
+   "hist": [
+    [
+     "2026-12-04T13:00:12+00:00",
+     4.75,
+     "bet365",
+     3.92
+    ],
+    [
+     "2026-12-05T18:22:02+00:00",
+     4.5,
+     "bet365",
+     3.92
+    ],
+    [
+     "2026-12-06T11:15:57+00:00",
+     4.5,
+     "bet365",
+     3.9
+    ]
+   ],
+   "ko": "2026-12-06T11:30:00+00:00"
+  },
+  {
+   "id": 256,
+   "date": "2026-12-06",
+   "player": "Josh Laurent",
+   "game": "Burnley v Preston",
+   "kind": "single",
+   "odds": 4.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "started, not booked",
+   "pids": [],
+   "lg": "Championship",
+   "close": 4.0,
+   "hist": [
+    [
+     "2026-12-04T13:14:54+00:00",
+     5.0,
+     "BetMGM",
+     3.52
+    ],
+    [
+     "2026-12-06T03:37:35+00:00",
+     5.0,
+     "BetMGM",
+     3.54
+    ],
+    [
+     "2026-12-06T11:16:48+00:00",
+     4.0,
+     "bet365",
+     3.75
+    ]
+   ],
+   "ko": "2026-12-06T12:00:00+00:00"
+  },
+  {
+   "id": 257,
+   "date": "2026-12-06",
+   "player": "Josh Laurent + Gvidas Gineitis",
+   "game": "Burnley v Preston / Genoa v Torino",
+   "kind": "double",
+   "odds": 19.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Laurent not booked",
+   "pids": [],
+   "lg": "Mixed"
+  },
+  {
+   "id": 258,
+   "date": "2026-12-06",
+   "player": "Kingsley Ehizibue",
+   "game": "Genoa v Torino",
+   "kind": "single",
+   "odds": 6.0,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub; played 90, not booked",
+   "pids": [],
+   "lg": "Serie A",
+   "close": 5.0,
+   "hist": [
+    [
+     "2026-12-04T13:00:12+00:00",
+     5.5,
+     "Sky Bet",
+     4.46
+    ],
+    [
+     "2026-12-04T16:05:03+00:00",
+     5.0,
+     "Paddy Power",
+     4.46
+    ],
+    [
+     "2026-12-06T11:15:57+00:00",
+     5.0,
+     "Paddy Power",
+     4.24
+    ]
+   ],
+   "ko": "2026-12-06T11:30:00+00:00"
+  },
+  {
+   "id": 259,
+   "date": "2026-12-06",
+   "player": "Anthony Elanga",
+   "game": "Newcastle v Sunderland",
+   "kind": "single",
+   "odds": 7.5,
+   "bookie": "BetMGM",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Golden Sub; off 80' for Murphy, neither booked",
+   "pids": [],
+   "lg": "Premier League",
+   "close": 7.5,
+   "hist": [
+    [
+     "2026-12-05T01:20:36+00:00",
+     7.5,
+     "BetMGM",
+     4.66
+    ],
+    [
+     "2026-12-05T18:36:34+00:00",
+     7.5,
+     "bet365",
+     4.66
+    ],
+    [
+     "2026-12-06T13:37:52+00:00",
+     7.5,
+     "bet365",
+     4.94
+    ]
+   ],
+   "ko": "2026-12-06T14:00:00+00:00"
+  },
+  {
+   "id": 260,
+   "date": "2026-12-06",
+   "player": "Kevin Danso + Jacob Ramsey + Anthony Elanga",
+   "game": "Newcastle v Sunderland",
+   "kind": "builder",
+   "odds": 56.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Danso booked; Ramsey and Elanga not",
+   "pids": [],
+   "lg": "Premier League"
+  },
+  {
+   "id": 261,
+   "date": "2026-12-06",
+   "player": "Michel Diaz",
+   "game": "Troyes v Lyon",
+   "kind": "single",
+   "odds": 3.6,
+   "bookie": "BetMGM",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "started, not booked",
+   "pids": [],
+   "lg": "Ligue 1"
+  },
+  {
+   "id": 262,
+   "date": "2026-12-06",
+   "player": "Tochukwu Nnadi",
+   "game": "Marseille v Nice",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "started, not booked",
+   "pids": [],
+   "lg": "Ligue 1",
+   "close": 4.333,
+   "hist": [
+    [
+     "2026-12-04T15:06:41+00:00",
+     4.333,
+     "bet365",
+     3.14
+    ]
+   ],
+   "ko": "2026-12-06T19:45:00+00:00"
+  },
+  {
+   "id": 263,
+   "date": "2026-12-06",
+   "player": "Koni De Winter",
+   "game": "AC Milan v Parma",
+   "kind": "single",
+   "odds": 7.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked",
+   "pids": [],
+   "lg": "Serie A",
+   "close": 9.5,
+   "hist": [
+    [
+     "2026-12-06T17:43:39+00:00",
+     9.5,
+     "bet365",
+     4.99
+    ]
+   ],
+   "ko": "2026-12-06T19:45:00+00:00"
   }
  ]
 }
