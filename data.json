@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T12:30:03.300419+00:00",
+ "updated": "2026-12-10T12:40:02.569407+00:00",
  "picks": [
   {
    "id": 4,
@@ -5462,6 +5462,76 @@
     ]
    ],
    "ko": "2026-12-06T19:45:00+00:00"
+  },
+  {
+   "id": 264,
+   "date": "2026-12-09",
+   "player": "Larin + Bashir Humphreys",
+   "game": "Southampton v Burnley",
+   "kind": "builder",
+   "odds": 22.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "Humphreys booked 62'; Larin not",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 265,
+   "date": "2026-12-09",
+   "player": "Patrick Agyemang",
+   "game": "Derby v Bristol City",
+   "kind": "single",
+   "odds": 4.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "started, not booked",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 266,
+   "date": "2026-12-09",
+   "player": "Daniel Oyegoke",
+   "game": "Lincoln v Stoke",
+   "kind": "single",
+   "odds": 5.5,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub; not booked (only House booked for Lincoln)",
+   "pids": [],
+   "lg": "Championship",
+   "close": 5.5,
+   "hist": [
+    [
+     "2026-12-09T19:18:11+00:00",
+     5.5,
+     "Sky Bet",
+     3.51
+    ]
+   ],
+   "ko": "2026-12-09T19:45:00+00:00"
+  },
+  {
+   "id": 267,
+   "date": "2026-12-09",
+   "player": "Bashir Humphreys",
+   "game": "Southampton v Burnley",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 4.0,
+   "note": "booked 62'",
+   "pids": [],
+   "lg": "Championship"
   }
  ]
 }
