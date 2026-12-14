@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:00:03.087490+00:00",
+ "updated": "2026-12-14T22:10:02.746303+00:00",
  "picks": [
   {
    "id": 4,
@@ -6059,6 +6059,21 @@
    "note": "Impact Sub; booked 59'",
    "pids": [],
    "lg": "Premier League"
+  },
+  {
+   "id": 297,
+   "date": "2026-12-14",
+   "player": "Javier Hernandez",
+   "game": "Espanyol v Celta",
+   "kind": "single",
+   "odds": 3.2,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 2.2,
+   "note": "booked 48'",
+   "pids": [],
+   "lg": "LaLiga"
   }
  ]
 }
