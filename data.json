@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:40:02.945800+00:00",
+ "updated": "2026-12-14T22:50:03.348271+00:00",
  "picks": [
   {
    "id": 4,
@@ -6104,6 +6104,21 @@
    "note": "not booked",
    "pids": [],
    "lg": "Serie A"
+  },
+  {
+   "id": 300,
+   "date": "2026-12-14",
+   "player": "Hernandez + Bentancur + Colombo",
+   "game": "Espanyol v Celta / Hull v Tottenham / Juventus v Monza",
+   "kind": "treble",
+   "odds": 38.08,
+   "bookie": "bet365",
+   "stake": 0.25,
+   "result": "L",
+   "pl": -0.25,
+   "note": "Colombo lost",
+   "pids": [],
+   "lg": ""
   }
  ]
 }
