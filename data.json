@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T19:20:02.858527+00:00",
+ "updated": "2026-12-14T19:30:03.388065+00:00",
  "picks": [
   {
    "id": 4,
@@ -5874,6 +5874,191 @@
    "note": "two same-game doubles; Meijers only leg won",
    "pids": [],
    "lg": "UEL/UECL"
+  },
+  {
+   "id": 288,
+   "date": "2026-12-11",
+   "player": "Hee-Chan Hwang",
+   "game": "Hamburg v Schalke",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked (scored)",
+   "pids": [],
+   "lg": "Bundesliga"
+  },
+  {
+   "id": 289,
+   "date": "2026-12-11",
+   "player": "Hee-Chan Hwang + Mertcan Ayhan",
+   "game": "Hamburg v Schalke",
+   "kind": "builder",
+   "odds": 17.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "neither booked",
+   "pids": [],
+   "lg": "Bundesliga"
+  },
+  {
+   "id": 290,
+   "date": "2026-12-11",
+   "player": "Luca Stephenson",
+   "game": "Bolton v Wrexham",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "Sky Bet",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "Super Sub; played 90, not booked",
+   "pids": [],
+   "lg": "Championship",
+   "close": 5.0,
+   "hist": [
+    [
+     "2026-12-09T21:31:49+00:00",
+     4.75,
+     "bet365",
+     3.72
+    ],
+    [
+     "2026-12-11T10:52:30+00:00",
+     5.0,
+     "Sky Bet",
+     3.72
+    ],
+    [
+     "2026-12-11T19:25:16+00:00",
+     5.0,
+     "Sky Bet",
+     3.66
+    ],
+    [
+     "2026-12-11T19:43:51+00:00",
+     5.0,
+     "Paddy Power",
+     3.66
+    ]
+   ],
+   "ko": "2026-12-11T20:00:00+00:00"
+  },
+  {
+   "id": 291,
+   "date": "2026-12-11",
+   "player": "Niko Sigur",
+   "game": "Auxerre v Toulouse",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked",
+   "pids": [],
+   "lg": "Ligue 1",
+   "close": 4.333,
+   "hist": [
+    [
+     "2026-12-10T20:06:46+00:00",
+     4.0,
+     "bet365",
+     3.27
+    ],
+    [
+     "2026-12-11T17:10:38+00:00",
+     4.333,
+     "bet365",
+     3.27
+    ],
+    [
+     "2026-12-11T19:24:42+00:00",
+     4.333,
+     "bet365",
+     3.19
+    ]
+   ],
+   "ko": "2026-12-11T19:45:00+00:00"
+  },
+  {
+   "id": 292,
+   "date": "2026-12-12",
+   "player": "Sebastian Berhalter",
+   "game": "Preston v Middlesbrough",
+   "kind": "single",
+   "odds": 5.0,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked (Boro no cards)",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 293,
+   "date": "2026-12-12",
+   "player": "Berhalter + Stanley Mills",
+   "game": "Preston v Middlesbrough",
+   "kind": "builder",
+   "odds": 19.0,
+   "bookie": "bet365",
+   "stake": 0.5,
+   "result": "L",
+   "pl": -0.5,
+   "note": "neither booked",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 294,
+   "date": "2026-12-12",
+   "player": "Edo Kayembe",
+   "game": "QPR v Watford",
+   "kind": "single",
+   "odds": 3.4,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 295,
+   "date": "2026-12-12",
+   "player": "(Mills + Berhalter) + Kayembe",
+   "game": "Preston v Boro / QPR v Watford",
+   "kind": "double",
+   "odds": 64.6,
+   "bookie": "bet365",
+   "stake": 0.25,
+   "result": "L",
+   "pl": -0.25,
+   "note": "builder + single; 3 legs, all lost",
+   "pids": [],
+   "lg": "Championship"
+  },
+  {
+   "id": 296,
+   "date": "2026-12-13",
+   "player": "Mats Wieffer",
+   "game": "Brighton v Everton",
+   "kind": "single",
+   "odds": 4.33,
+   "bookie": "William Hill",
+   "stake": 1,
+   "result": "W",
+   "pl": 3.33,
+   "note": "Impact Sub; booked 59'",
+   "pids": [],
+   "lg": "Premier League"
   }
  ]
 }
