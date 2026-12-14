@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T22:30:03.778995+00:00",
+ "updated": "2026-12-14T22:40:02.945800+00:00",
  "picks": [
   {
    "id": 4,
@@ -6074,6 +6074,36 @@
    "note": "booked 48'",
    "pids": [],
    "lg": "LaLiga"
+  },
+  {
+   "id": 298,
+   "date": "2026-12-14",
+   "player": "Rodrigo Bentancur",
+   "game": "Hull v Tottenham",
+   "kind": "single",
+   "odds": 3.4,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "W",
+   "pl": 2.4,
+   "note": "booked",
+   "pids": [],
+   "lg": "Premier League"
+  },
+  {
+   "id": 299,
+   "date": "2026-12-14",
+   "player": "Leonardo Colombo",
+   "game": "Juventus v Monza",
+   "kind": "single",
+   "odds": 3.5,
+   "bookie": "bet365",
+   "stake": 1,
+   "result": "L",
+   "pl": -1,
+   "note": "not booked",
+   "pids": [],
+   "lg": "Serie A"
   }
  ]
 }
